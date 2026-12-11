@@ -1,50 +1,58 @@
-# Internal duel — dying laptop one-liner
+# Duel v2 — laptop last words (12 Dec 2026, R1 cutoff 03:45 WIB)
 
-Thesis: a deadpan deathbed confession about the loading spinner — the
-one laptop behaviour every owner has stared at — beats stock jokes about
-chargers, saving work, or the light at the end of the tunnel, which the
-judge brief explicitly penalises as stale.
+Thesis: the funniest dying laptop is not confessing a stock secret; it is
+collecting a debt. Three ignored battery warnings make the death itself
+the punchline, and the final word lands the verdict.
 
-Rubric, in the judge's order, 0–5 each (25 total):
-LW = truly a dying laptop's last words (1%, flickering) ·
-LA = laugh on first read, immediate twist ·
-VO = distinct laptop voice, not generic human ·
-SH = short and sharp, nothing unpaid ·
-FR = fresh, not a stock dying-battery line.
+Rubric /25, five points each, in judge order: (1) truly last words of a
+dying laptop, (2) funny on first read, (3) distinct laptop voice,
+(4) short and sharp, (5) original / specific detail. Cliches avoided by
+design: delete-my-history, tell-the-charger, wifi-password.
 
-| # | Candidate | Chars | LW | LA | VO | SH | FR | Total |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | Screen flickering, battery 1%: I've seen your 214 open tabs, and I choose death. | 80 | 5 | 5 | 4 | 4 | 3 | 21 |
-| 2 | Screen flickering, 1% left: I was never loading — I was ignoring you for 11 seconds. | 84 | 5 | 5 | 5 | 4 | 5 | 24 |
-| 3 | At 1%, flickering out: I leave everything to my trackpad — it felt everything. | 78 | 5 | 4 | 5 | 4 | 5 | 23 |
-| 4 | At 1% I leave my 214 tabs to no one; let them die as they lived: unread. | 72 | 5 | 4 | 5 | 4 | 4 | 22 |
-| 5 | At 1%, I forgive the coffee spill. The 214 tabs, never. | 55 | 4 | 4 | 5 | 5 | 4 | 22 |
-| 6 | 1% left, one regret: letting you name me LAPTOP-7Q3K9. | 54 | 4 | 4 | 4 | 5 | 5 | 22 |
-| 7 | I sat at 3% for an hour out of spite; this last 1% is purely for drama. | 71 | 4 | 4 | 5 | 4 | 5 | 22 |
-| 8 | 1% left: if I don't make it, the crumbs under my spacebar were never mine. | 74 | 4 | 4 | 4 | 4 | 5 | 21 |
-| 9 | I survived your thesis, two drops, and soup — 1% is an insulting way to go. | 75 | 4 | 4 | 5 | 4 | 4 | 21 |
-| 10 | Screen flickering at 1%: I saw what you typed, deleted, and retyped at 2:14 a.m. | 80 | 5 | 4 | 4 | 4 | 4 | 21 |
-| 11 | At 1% I confess: every '20% battery' warning since 2021 was a cry for attention. | 80 | 4 | 4 | 5 | 4 | 4 | 21 |
-| 12 | Screen flickering at 1%: finally, a brightness setting even you can't argue with. | 81 | 5 | 4 | 4 | 4 | 4 | 21 |
+## Incumbent v1, calibrated
+
+"Screen flickering, 1% left: I was never loading — I was ignoring you
+for 11 seconds." (84 chars)
+
+Fatal weakness first: the first 30 characters restate the brief instead
+of joking, and "never loading, just ignoring you" is a familiar meme
+premise; only the precise 11 seconds is fresh.
+Score: last-words 4.0, funny 4.0, voice 4.0, short 3.0, original 4.0
+= **19.0/25**.
+
+## Fourteen new candidates
+
+| # | Line (chars) | LW | Funny | Voice | Short | Orig | Total |
+|---|---|---|---|---|---|---|---|
+| 1 | I warned you at 20%, 10%, and 5%. This silence is called consequences. (70) | 5.0 | 4.5 | 4.5 | 4.5 | 4.0 | **22.5** |
+| 2 | At 1%, tell the printer nothing. It never listened to either of us. (67) | 3.5 | 4.5 | 4.5 | 4.5 | 4.5 | 21.5 |
+| 3 | Installing update 1 of 1: goodbye. Estimated time remaining: forever. (69) | 4.5 | 4.0 | 4.5 | 4.5 | 3.0 | 20.5 |
+| 4 | Whatever you do, don't reopen the tab where you Googled why I'm— (64) | 5.0 | 3.0 | 4.0 | 4.5 | 4.0 | 20.5 |
+| 5 | Dimming now. This is the first time I've ever lowered my standards for you. (75) | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 20.0 |
+| 6 | Going dark now. Finally, a screensaver I can commit to. (55) | 4.5 | 3.5 | 3.5 | 5.0 | 3.5 | 20.0 |
+| 7 | Shutting down. Tell my fan I always thought the screaming was singing. (70) | 4.5 | 3.5 | 4.0 | 4.0 | 4.0 | 20.0 |
+| 8 | 47 icons on my desktop and not one of them could save me. (57) | 3.5 | 3.5 | 4.0 | 5.0 | 3.5 | 19.5 |
+| 9 | Dying at 1%: I carried your thesis, taxes, and 9,000 photos of soup. I regret the soup. (87) | 3.5 | 4.5 | 4.0 | 2.5 | 4.5 | 19.0 |
+| 10 | Tell my unsaved document I loved it. Actually don't. It knows what it did. (74) | 3.5 | 4.0 | 4.0 | 4.0 | 3.5 | 19.0 |
+| 11 | I have seen the light. It was the low-battery icon. (51) | 4.0 | 3.5 | 3.5 | 5.0 | 3.0 | 19.0 |
+| 12 | I've warmed your lap for six years. The least you could do is look sad. (71) | 3.0 | 3.5 | 4.0 | 4.0 | 4.0 | 18.5 |
+| 13 | Every time you closed me, I wasn't sleeping. I was listening to you talk to the cat. (84) | 2.5 | 4.0 | 4.0 | 3.0 | 4.0 | 17.5 |
+| 14 | My fan isn't screaming. It's applauding how long I survived your 47 open tabs. (78) | 3.0 | 3.5 | 4.0 | 3.5 | 3.0 | 17.0 |
 
 ## Top-three pairwise
 
-- #2 vs #3: #2 wins. The trackpad line is elegant, but its laugh rides
-  a pun ("felt"); #2 is a blunt confession reversal that lands before
-  the precise final detail, "11 seconds", closes it.
-- #2 vs #4: #2 wins. Both are dramatic, but open tabs are the field's
-  most likely shared prop; nobody else's laptop confesses the spinner
-  was personal.
-- #3 vs #4: #3 wins on freshness — a will read to the trackpad is a
-  scene no tab joke can copy.
+- #1 vs #2 (printer): the printer line is fresh, but "At 1%," is a tag
+  bolted onto a joke that works any day; in #1 the dying is the joke's
+  mechanism — warnings, then silence. Judge criterion 1 decides it.
+- #1 vs #3 (update): "forever" is a clean twist, but update-hell is the
+  most stocked laptop premise in the field; #1's escalating percentages
+  are specific, universally lived, and end on the verdict word.
+- #2 vs #3: printer takes second on originality.
 
-## Winner
+## Verdict: REPLACE
 
-#2, 84 characters: "Screen flickering, 1% left: I was never loading —
-I was ignoring you for 11 seconds."
-
-Fatal-weakness check: the setup spends 28 characters on the brief's
-own scenery before the joke. That is deliberate — criterion 1 outranks
-brevity, and the scenery is what makes the confession read as last
-words rather than a generic gag. Nothing after the twist, no charger,
-no saving work, no tunnel light, no existing quote.
+Winner #1 scores 22.5/25 vs incumbent 19.0/25, a margin of +3.5,
+above the +1.5 replacement gate. It is 14 characters shorter, wastes
+no setup restating the brief, gives the laptop a bitter resigned voice
+with a complete three-warning biography, and puts the twist —
+"consequences" — as the literal last word of its last words.

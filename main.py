@@ -1,14 +1,16 @@
 """Write a dying laptop's last words to /output/entry.txt.
 
-One deterministic line, standard library only: at 1% with the screen
-flickering, the laptop confesses the loading spinner was personal.
+One deterministic line, standard library only: after three ignored
+low-battery warnings, the laptop names the coming silence.
 """
 
 import os
 
+# The three percentages are the whole biography: warned, warned, warned,
+# ignored every time -- so the death itself becomes the punchline.
 LINE = (
-    "Screen flickering, 1% left: I was never loading "
-    "\u2014 I was ignoring you for 11 seconds."
+    "I warned you at 20%, 10%, and 5%. "
+    "This silence is called consequences."
 )
 
 
